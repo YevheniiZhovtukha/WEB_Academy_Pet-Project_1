@@ -1,0 +1,231 @@
+body {
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    padding: 0 24px;
+    min-height: 56px;
+    background: #FFDC73;
+    max-width: 100vw;
+}
+
+.logo {
+    justify-self: left;
+    align-self: center;
+}
+
+nav {
+    justify-self: right;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 16px;
+}
+
+nav a {
+    color: #222;
+    text-decoration: none;
+    padding: 0 12px;
+    display: grid;
+    place-items: center;
+}
+
+nav a:hover {
+    color: #fff;
+    background-color: #F2BD1E;
+}
+
+.micro-1 {
+    display: grid;
+    grid-auto-flow: row;
+    gap: 20px;
+    justify-items: center;
+    background-color: #000;
+    color: #fff;
+}
+
+.micro-1_img {
+    max-width: 550px;
+    display: block;
+    margin: 20px auto;
+}
+
+.micro-1_img>img {
+    max-width: 100%;
+    height: auto;
+}
+
+.micro-1_item {
+    text-align: center;
+    margin: 60px auto 0 auto;
+}
+
+.micro-1_item>h2 {
+    font-size: 33px;
+    color: rgba(160, 160, 159, 0.8);
+}
+
+.micro-1_item>h1 {
+    font-size: 65px;
+}
+
+.micro-1_item>button {
+    margin-top: 30px;
+    padding: 10px 50px;
+    font-size: 10px;
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 30px;
+    background: transparent;
+}
+
+.micro-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    background-color: #fff;
+}
+
+.micro-2_img {
+    max-width: 520px;
+    display: block;
+    margin: 50px auto;
+}
+
+.micro-2_img>img {
+    max-width: 100%;
+    height: auto;
+}
+
+.micro-2_item {
+    text-align: center;
+    max-width: 350px;
+    margin: auto 95px;
+}
+
+.micro-2_item>h2 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.micro-2_item>p {
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.micro-2_item>button {
+    margin-top: 20px;
+    padding: 10px 40px;
+    font-size: 10px;
+    color: #fff;
+    border: 0px solid;
+    border-radius: 30px;
+    background: #A0138E;
+}
+
+.contacts {
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background-color: #000;
+    min-height: 100px;
+    font-size: 29px;
+}
+
+.micro-3 {
+    display: grid;
+    grid-auto-flow: column;
+}
+
+.micro-3_item {
+    text-align: center;
+    margin: 150px 150px 250px 135px;
+}
+
+.micro-3_item>h2 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.micro-3_item>p {
+    font-size: 15px;
+    margin: 20px auto 30px auto;
+}
+
+.micro-3_item>button {
+    margin-top: 20px;
+    padding: 10px 40px;
+    font-size: 10px;
+    color: #fff;
+    border: 0px solid;
+    border-radius: 30px;
+    background: #A0138E;
+}
+
+.micro-3_img {
+    display: block;
+    margin: 65px 75px;
+}
+
+.micro-3_img>img {
+    max-width: 430px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.favorites {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 10px;
+    background-color: #F2BD1E;
+}
+
+.favorites>h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 30px;
+    margin: 40px 0 20px 0;
+}
+
+.micro-5 {
+    display: grid;
+    grid-auto-flow: row;
+    gap: 10px;
+    justify-items: center;
+    margin: 40px auto;
+    background: url(img/micro_5.jpg);
+    width: 300px;
+    height: 220px;
+    position: relative;
+}
+
+.micro-5_item {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #D9D9D9;
+    opacity: 0.77;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    height: 80px;
+}
+
+.footer_item {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer p {
+    padding: 30px 0;
+}
